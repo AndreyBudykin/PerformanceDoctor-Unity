@@ -1,0 +1,11 @@
+{
+  "name": "PerformanceDoctor.Editor.Tests",
+  "references": ["PerformanceDoctor.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "versionDefines": [
+    { "name": "com.unity.test-framework", "expression": "1.0.0", "define": "PD_TEST_FRAMEWORK" }
+  ],
+  "defineConstraints": ["PD_TEST_FRAMEWORK"],
+  "autoReferenced": false
+}
