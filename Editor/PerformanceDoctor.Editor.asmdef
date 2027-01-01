@@ -1,0 +1,6 @@
+{
+  "name": "PerformanceDoctor.Editor",
+  "rootNamespace": "PerformanceDoctor.Editor",
+  "references": ["PerformanceDoctor.Runtime"],
+  "includePlatforms": ["Editor"]
+}
