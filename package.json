@@ -1,0 +1,20 @@
+{
+  "name": "dev.performance-doctor.core",
+  "displayName": "Performance Doctor",
+  "version": "0.2.0",
+  "license": "MIT",
+  "unity": "2022.3",
+  "description": "Time a run, locate slow frames, compare local performance reports and reproduce CPU pressure in a controlled sample.",
+  "keywords": ["profiling", "performance", "frame-time", "mobile"],
+  "dependencies": {
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Frame Budget Lab",
+      "description": "Opt in to a time-limited main-thread load in a test scene.",
+      "path": "Samples~/FrameBudgetLab"
+    }
+  ]
+}
