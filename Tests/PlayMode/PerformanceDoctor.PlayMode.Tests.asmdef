@@ -1,0 +1,10 @@
+{
+  "name": "PerformanceDoctor.PlayMode.Tests",
+  "references": ["PerformanceDoctor.Runtime"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "versionDefines": [
+    { "name": "com.unity.test-framework", "expression": "1.0.0", "define": "PD_TEST_FRAMEWORK" }
+  ],
+  "defineConstraints": ["PD_TEST_FRAMEWORK"],
+  "autoReferenced": false
+}
